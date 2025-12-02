@@ -1,0 +1,793 @@
+[
+  {
+    "tier": "Diamond",
+    "companies": [
+      {
+        "id": "amazon",
+        "name": "Amazon",
+        "description": "Science at Amazon enables new customer experiences, addresses existing customer pain points, complements engineering and product disciplines, and is a critical functional skill for all Amazon businesses. This focus on the customer and the company's ability to have impact at global scale attracts some of the brightest minds in artificial intelligence, machine learning, and related fields."
+      },
+      {
+        "id": "ant-group",
+        "name": "Ant Group",
+        "description": "Ant Group traces its roots back to Alipay, established in 2004 to create trust between online sellers and buyers. Over the years, it has grown into a leading open internet platform using technological innovation to support partners in providing inclusive digital life and financial services to consumers and small‑ and medium‑sized enterprises."
+      },
+      {
+        "id": "apple",
+        "name": "Apple",
+        "description": "Apple is where individual imaginations gather together, committing to values that lead to great work. Here, you'll do more than join something—you'll add something."
+      },
+      {
+        "id": "biohub",
+        "name": "Biohub",
+        "description": "Leading the new era of AI‑powered biology, Biohub brings together scientists, engineers and AI experts with a mission to help scientists cure or prevent all disease."
+      },
+      {
+        "id": "bytedance",
+        "name": "ByteDance",
+        "description": "Founded in 2012, ByteDance's mission is to inspire creativity and enrich life. Its product suite (TikTok, CapCut, Lark, Pico, Toutiao, Douyin, Fanqie Novel and Xigua Video) makes it easier and more fun for people to connect with, consume and create content."
+      },
+      {
+        "id": "citadel",
+        "name": "Citadel and Citadel Securities",
+        "description": "Citadel is one of the world's leading alternative investment managers. It seeks the highest and best use of investor capital to deliver market‑leading results and contribute to broader economic growth. Citadel Securities provides institutional and retail investors with liquidity they need to execute transactions in all market conditions."
+      },
+      {
+        "id": "linux-foundation",
+        "name": "Cloud Native Computing Foundation/PyTorch Foundation (Linux Foundation)",
+        "description": "The Linux Foundation supports and promotes open‑source software and technologies. Acting as a neutral hub, it allows developers and organizations to collaborate on projects, manage them and scale them using open technology. Its work includes training, events and infrastructure for open‑source projects."
+      },
+      {
+        "id": "cogs-marvel",
+        "name": "Cogs & Marvel",
+        "description": "An experience agency driven to build incredible things that connect people in inspiring ways."
+      },
+      {
+        "id": "de-shaw-research",
+        "name": "D. E. Shaw Research",
+        "description": "Based in New York City, D.E. Shaw Research develops and uses advanced computational technologies, including molecular simulations and machine learning, to understand biologically and pharmaceutically significant molecules at atomic detail and design precisely targeted drugs."
+      },
+      {
+        "id": "gm",
+        "name": "General Motors",
+        "description": "GM is building the future of transportation with advanced technology to deliver safer, smarter and lower‑emission vehicles. Its teams bring deep technology, engineering and design expertise to create impact today and move us closer to that vision."
+      },
+      {
+        "id": "google",
+        "name": "Google",
+        "description": "Google is home to world‑class research teams whose foundational breakthroughs have helped usher in a new era of AI."
+      },
+      {
+        "id": "handshake-ai",
+        "name": "Handshake AI",
+        "description": "Handshake is the career platform for Gen Z and an expert network for leading AI labs. With a community of over 18 million verified students and alumni from more than 1,500 colleges (including 3 million graduate‑level domain experts and 500K PhDs), Handshake connects AI labs with subject‑matter experts to provide high‑quality AI training data."
+      },
+      {
+        "id": "hudson-river",
+        "name": "Hudson River Trading",
+        "description": "A quantitative trading firm employing mathematicians, computer scientists, statisticians, physicists and engineers. It fosters a collaborative culture and seeks the brightest quantitative and technical minds to solve the most interesting problems in finance."
+      },
+      {
+        "id": "jane-street",
+        "name": "Jane Street",
+        "description": "Quantitative trading firm trading on more than 200 venues in 45 countries. Its machine‑learning team builds neural network models driving trading strategies and the infrastructure that enables training and inference, and it seeks smart, curious individuals from industry and academia."
+      },
+      {
+        "id": "jump-trading",
+        "name": "Jump Trading",
+        "description": "Leading global trading firm combining sophisticated quantitative research, cutting‑edge technology and an entrepreneurial culture. It leverages proprietary technology to analyze massive data sets and identify trends in global markets."
+      },
+      {
+        "id": "lambda",
+        "name": "Lambda",
+        "description": "The Superintelligence Cloud enabling AI‑focused organizations to build, test and deploy AI products at scale. Its product portfolio includes on‑prem GPU systems, hosted GPUs across public and private clouds and managed inference services."
+      },
+      {
+        "id": "lightwheel",
+        "name": "Lightwheel Limited",
+        "description": "Provides simulation and synthetic data infrastructure for embodied AI. It creates SimReady assets, datasets and environments that power robot learning and evaluation across platforms, bridging simulation and reality to enable faster, scalable physical AI development."
+      },
+      {
+        "id": "mbzuai",
+        "name": "MBZUAI – Institute of Foundation Models",
+        "description": "Pioneers academic research in generative AI, developing foundation models for language, vision and biology with potential to transform fields such as healthcare, climate and sustainability."
+      },
+      {
+        "id": "microsoft",
+        "name": "Microsoft Corporation",
+        "description": "At Microsoft Research, scientists accelerate discovery and technology innovation to empower every person and organization to achieve more."
+      },
+      {
+        "id": "ollama",
+        "name": "Ollama",
+        "description": "Runs AI models locally and in the cloud."
+      },
+      {
+        "id": "optiver",
+        "name": "Optiver",
+        "description": "Global market maker founded in Amsterdam. With nearly 2,000 employees in offices worldwide, Optiver provides liquidity through competitive pricing, execution and risk management and is united in its commitment to improve the market."
+      },
+      {
+        "id": "poolside",
+        "name": "poolside",
+        "description": "Frontier lab building the world's most capable AI tools for software. Its models are purpose‑built to excel at software engineering tasks and power advanced agentic applications."
+      },
+      {
+        "id": "qualcomm-ai",
+        "name": "Qualcomm AI Research",
+        "description": "Advances AI to make perception, reasoning and action ubiquitous across devices. The team makes breakthroughs in fundamental AI research and scales them across industries, pushing the boundaries of what's possible."
+      },
+      {
+        "id": "reflection",
+        "name": "Reflection",
+        "description": "Builds frontier open foundation models."
+      },
+      {
+        "id": "renaissance",
+        "name": "Renaissance Philanthropy",
+        "description": "Non‑profit enabling ambitious science, technology and innovation through time‑bound, thesis‑driven funds. Since May 2024 it has catalyzed $214 million, partnering with major foundations and organizations to raise funds and unlock additional capital."
+      },
+      {
+        "id": "shopify",
+        "name": "Shopify",
+        "description": "All‑in‑one commerce platform to start, run and grow a business. Shopify's independence‑focused platform has grown to 10,000 employees and generated over $496 billion in sales for millions of merchants in 175 countries."
+      },
+      {
+        "id": "susquehanna",
+        "name": "Susquehanna International Group",
+        "description": "Global leader in quantitative research and trading driven by machine‑learning and deep learning techniques. Integrated teams of researchers, engineers and traders develop high‑performance models to forecast price dynamics, liquidity and market impact."
+      },
+      {
+        "id": "tesla",
+        "name": "Tesla",
+        "description": "Develops and deploys autonomy at scale in vehicles, robots and more. Its approach uses advanced AI for vision and planning with efficient inference hardware to achieve full self‑driving, bipedal robotics and beyond."
+      },
+      {
+        "id": "de-shaw-group",
+        "name": "The D. E. Shaw Group",
+        "description": "Global investment and technology development firm founded in 1988, with more than 2,500 people worldwide. Technical staff collaborate on challenging problems impacting the firm's success using analytical, mathematical and software design skills."
+      },
+      {
+        "id": "turing",
+        "name": "Turing",
+        "description": "Accelerates AGI advancement by integrating human intelligence with AI to drive real‑world results. It refines large‑scale models, optimizes AI performance and supports enterprises with custom engineering, LLM development and scalable AGI deployment."
+      }
+    ]
+  },
+  {
+    "tier": "Platinum",
+    "companies": [
+      {
+        "id": "adia",
+        "name": "Abu Dhabi Investment Authority",
+        "description": "Globally diversified investment institution that prudently invests funds on behalf of the Government of Abu Dhabi through a strategy focused on long‑term value creation."
+      },
+      {
+        "id": "arm",
+        "name": "Arm",
+        "description": "Arm's foundational technology is defining the future of computing. Built on the world's greatest technology ecosystem, Arm powers technology revolutions including cloud computing, automotive and autonomous systems, IoT, the metaverse and beyond."
+      },
+      {
+        "id": "bloomberg",
+        "name": "Bloomberg",
+        "description": "Bloomberg has used AI for more than 15 years to process and organize growing volumes of structured and unstructured financial information. Over 350 AI researchers and engineers deploy technologies such as NLP, ML, computer vision and generative models to provide reliable data, news and analytics to customers."
+      },
+      {
+        "id": "capital-one",
+        "name": "Capital One",
+        "description": "A financial services company with significant investment in AI research and technology (see company's AI Research site for details)."
+      },
+      {
+        "id": "cohere",
+        "name": "Cohere",
+        "description": "Cohere provides cutting‑edge multilingual models, advanced retrieval and an AI workspace tailored for the modern enterprise — all within a single, secure platform."
+      },
+      {
+        "id": "databricks",
+        "name": "Databricks",
+        "description": "Data and AI company whose Data Intelligence Platform is used by more than 15,000 organizations (including Block, Comcast, Condé Nast, Rivian, Shell and over 60% of the Fortune 500) to control their data and put it to work with AI. Databricks was founded by the original creators of Apache Spark."
+      },
+      {
+        "id": "drw",
+        "name": "DRW",
+        "description": "Diversified trading firm with decades of experience bringing sophisticated technology and exceptional people together to operate in markets around the world. Headquartered in Chicago with offices globally, DRW trades various asset classes such as Fixed Income, ETFs, Equities, FX, Commodities and Energy, and has expanded into other areas using its expertise."
+      },
+      {
+        "id": "emmi-ai",
+        "name": "Emmi AI",
+        "description": "Redefines how industries innovate by making simulations fast, scalable and intelligent. Its AI‑powered physics architecture slashes simulation times from days to seconds."
+      },
+      {
+        "id": "encord",
+        "name": "Encord",
+        "description": "Multimodal data platform for AI. Allows AI teams to manage, curate and label petabytes of images, videos, audio, documents, text and DICOM files on one unified platform while using AI‑assisted workflows with human‑in‑the‑loop speed and accuracy."
+      },
+      {
+        "id": "g-research",
+        "name": "G‑Research",
+        "description": "Hires the brightest minds to tackle the biggest questions in finance by pairing expertise with machine learning, big data and emerging technologies to predict movements in financial markets."
+      },
+      {
+        "id": "groq",
+        "name": "Groq",
+        "description": "AI inference platform redefining price performance. Its custom‑built LPU and cloud are designed to run powerful models instantly, reliably and at low cost per token. Over 2 million developers rely on Groq."
+      },
+      {
+        "id": "ibm",
+        "name": "IBM",
+        "description": "Leading provider of hybrid cloud, AI and consulting expertise. IBM helps clients in more than 175 countries glean insights from data, streamline processes, reduce costs and gain competitive edge. Its innovations in AI, quantum computing and industry‑specific cloud solutions deliver open and flexible options."
+      },
+      {
+        "id": "imc",
+        "name": "IMC",
+        "description": "Research‑ and technology‑driven trading firm with diversified strategies across global markets. IMC applies advanced machine learning to expand features, models and strategies that predict market behaviour and enhance performance, and recruits PhD and industry candidates to tackle challenging problems in quantitative finance."
+      },
+      {
+        "id": "intuit",
+        "name": "Intuit",
+        "description": "Global financial technology platform powering prosperity for individuals and communities. Serving 100 million customers worldwide through TurboTax, Credit Karma, QuickBooks and Mailchimp, Intuit continually develops innovative ways to help everyone prosper."
+      },
+      {
+        "id": "invisible-tech",
+        "name": "Invisible Technologies",
+        "description": "AI operating system for the enterprise. Its end‑to‑end platform structures messy data, builds digital workflows, deploys agentic solutions, evaluates impact and mobilizes human experts. It has trained foundation models for more than 80% of the world's leading AI model providers, including Cohere, Microsoft and AWS."
+      },
+      {
+        "id": "jetbrains",
+        "name": "JetBrains",
+        "description": "Trusted by 11 million developers and 90% of Fortune Global Top 100 companies for award‑winning IDEs like IntelliJ IDEA and PyCharm. Creator of Kotlin, Google's preferred language for Android development."
+      },
+      {
+        "id": "naver",
+        "name": "NAVER",
+        "description": "Global technology leader driving the future of AI, cloud computing and digital ecosystems. Developer of HyperCLOVA X, an advanced large language model optimized for Korean. NAVER delivers next‑generation AI solutions powering its search, commerce, fintech and enterprise applications."
+      },
+      {
+        "id": "nebius",
+        "name": "Nebius",
+        "description": "Technology company building full‑stack infrastructure to service the explosive growth of the global AI industry. Develops large‑scale GPU clusters, cloud platforms and developer tools. Headquartered in Amsterdam with R&D hubs across Europe, North America and Israel."
+      },
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "description": "Leading entertainment service with over 300 million paid memberships across 190+ countries. Offers TV series, films and games across genres and languages. Members can watch anywhere and change plans anytime."
+      },
+      {
+        "id": "nvidia",
+        "name": "NVIDIA",
+        "description": "Pioneered accelerated computing to tackle challenges nobody else can. Its work in AI and digital twins is transforming major industries and impacting society."
+      },
+      {
+        "id": "oracle",
+        "name": "Oracle",
+        "description": "Provides suites of integrated applications plus secure, autonomous infrastructure in the Oracle Cloud. Helps people see data in new ways, discover insights and unlock possibilities."
+      },
+      {
+        "id": "revelo",
+        "name": "Revelo",
+        "description": "Specializes in providing expert data for improving LLM code generation. Having worked with nearly every major LLM, Revelo brings at‑scale experience, access to over 2 million elite engineers and a partner‑focused approach to help frontier LLMs generate production‑grade code."
+      },
+      {
+        "id": "salesforce",
+        "name": "Salesforce",
+        "description": "World's leading customer relationship management technology, helping organizations build and improve customer relationships. Its Starter Suite helps small businesses get organized and grow with the #1 AI CRM. Salesforce unifies data and re‑imagines business for the world of AI with Agentforce, providing autonomous AI agents and more."
+      },
+      {
+        "id": "scale-ai",
+        "name": "Scale AI",
+        "description": "Fuels the generative AI revolution. Its proprietary data engine powers large language, generative and computer vision models with high‑quality data. Scale's experience partnering with leading AI companies offers a blueprint for organizations to apply AI."
+      },
+      {
+        "id": "snowflake",
+        "name": "Snowflake",
+        "description": "Data cloud company that helps businesses ingest, process, analyze and model data and build and share data and AI applications. Enables faster innovation and better use of data."
+      },
+      {
+        "id": "sony",
+        "name": "Sony",
+        "description": "Creative entertainment company seeking to leverage AI to unleash human creativity. Aims to elevate artists and transform lifestyles, revolutionizing culture and inspiring lives around the world."
+      },
+      {
+        "id": "soundpatrol",
+        "name": "SoundPatrol",
+        "description": "Builds AI‑native infrastructure for the future of music and video, powering copyright protection, catalog restoration and generative tools. Supports artists, rights holders and platforms with real‑time enforcement, watermarking and scalable model development."
+      },
+      {
+        "id": "td-layer6",
+        "name": "TD Bank Group – Layer6 AI",
+        "description": "Provides financial products and services to over 27.9 million customers worldwide. Through its AI research lab Layer6, it develops and deploys industry‑leading AI and machine learning systems advancing AI in financial services."
+      },
+      {
+        "id": "waymo",
+        "name": "Waymo",
+        "description": "Aims to be the world's most trusted driver. Develops self‑driving technology to make transportation safer, more accessible and more sustainable without someone in the driver's seat."
+      },
+      {
+        "id": "wandb",
+        "name": "Weights & Biases",
+        "description": "AI developer platform powering the AI industry. Used by more than 1,500 customers (including AstraZeneca, Canva, Cohere, OpenAI, Meta, Snowflake, Square, Toyota and Wayve) to build AI models and agentic AI applications."
+      },
+      {
+        "id": "wells-fargo",
+        "name": "Wells Fargo",
+        "description": "(Description not available)"
+      },
+      {
+        "id": "writer",
+        "name": "WRITER",
+        "description": "AI‑powered writing platform helping businesses, creators and teams generate high‑quality content quickly and efficiently. Combines natural language processing with deep customization for scale and precision."
+      },
+      {
+        "id": "xtx-markets",
+        "name": "XTX Markets",
+        "description": "Leading algorithmic trading firm using state‑of‑the‑art machine learning to produce price forecasts for over 50,000 financial instruments across equities, fixed income, currencies, commodities and crypto."
+      }
+    ]
+  },
+  {
+    "tier": "Gold",
+    "companies": [
+      {
+        "id": "alibaba-cloud",
+        "name": "Alibaba Cloud",
+        "description": "Leading cloud computing and AI company. Leveraging its proprietary Apsara Cloud operating system, Alibaba Cloud offers a comprehensive suite of cloud services across Infrastructure‑as‑a‑Service, Platform‑as‑a‑Service and Model‑as‑a‑Service to customers worldwide."
+      },
+      {
+        "id": "appen",
+        "name": "Appen",
+        "description": "Delivers high‑quality human‑sourced training data and model evaluations across multilingual, multimodal and domain‑specific scenarios. With over 25 years of experience and more than one million contributors in 200+ countries, Appen helps the world's top AI teams build reliable models using its Mercury, ADAP and CrowdGen platforms."
+      },
+      {
+        "id": "atlassian",
+        "name": "Atlassian",
+        "description": "Leading provider of collaboration, development and issue‑tracking software for teams. Advances the power of collaboration with products like Jira, Confluence, Trello and Loom, aiming to unleash the potential of every team."
+      },
+      {
+        "id": "blackrock",
+        "name": "BlackRock Systematic",
+        "description": "Main quantitative investing unit of BlackRock, the world's largest asset manager, managing more than twelve trillion dollars of client assets."
+      },
+      {
+        "id": "cartesia-ai",
+        "name": "Cartesia AI",
+        "description": "Mission is to build the next generation of AI: ubiquitous, interactive intelligence that runs wherever you are."
+      },
+      {
+        "id": "cerebras",
+        "name": "Cerebras Systems",
+        "description": "Creator of the CS‑3 system powered by the world's largest and fastest commercially available AI processor (the Wafer‑Scale Engine‑3). CS‑3s can be clustered to build large AI supercomputers while simplifying model deployment and avoiding complex distributed computing. Cerebras Inference delivers breakthrough speeds."
+      },
+      {
+        "id": "commbank",
+        "name": "Commonwealth Bank of Australia",
+        "description": "Australia's leading provider of integrated financial services, including retail, premium, business and institutional banking, superannuation, insurance and share‑broking. Recognized among the top five banks globally for AI and #1 in APAC in the 2024 Evident AI Index."
+      },
+      {
+        "id": "datacurve",
+        "name": "Datacurve AI",
+        "description": "Works with leading foundation model labs and enterprises to provide high‑quality and complex data, unlocking model improvements and new capabilities."
+      },
+      {
+        "id": "datadog",
+        "name": "Datadog",
+        "description": "Observability and security platform for cloud applications. Its AI research lab develops Observability Foundation Models for multi‑modal telemetry analysis, Site Reliability Engineering agents to resolve incidents and Production Code Repair agents to identify and repair performance issues."
+      },
+      {
+        "id": "datology-ai",
+        "name": "DatologyAI",
+        "description": "Provides a data curation suite that automatically curates and optimizes petabytes of data, creating enhanced training data for AI model training."
+      },
+      {
+        "id": "distyl-ai",
+        "name": "Distyl AI",
+        "description": "Partners with blue‑chip leaders to help them create the enterprises of the future. Its technology, talent and research have driven outcomes for leaders in telecommunications, healthcare and financial services. The proprietary Distillery platform curates context across the enterprise and adapts to each customer's needs."
+      },
+      {
+        "id": "figma",
+        "name": "Figma Inc.",
+        "description": "Platform where teams turn ideas into world‑class digital products and experiences. Since 2012, Figma has evolved from a design tool to a connected, AI‑powered platform that helps teams go from idea to shipped product."
+      },
+      {
+        "id": "fundamental-tech",
+        "name": "Fundamental Technologies Inc.",
+        "description": "Building a superhuman prediction engine powered by a Large Tabular Model designed to universalize knowledge for advanced tabular predictions. Aims to redefine how enterprises interact with their tabular data."
+      },
+      {
+        "id": "genesis-mol",
+        "name": "Genesis Molecular AI",
+        "description": "Pioneer in foundation models for molecular AI to unlock a new era of drug design and development. Its GEMS platform integrates AI and physics to generate and optimize drug molecules, including the Pearl generative diffusion model for structure prediction."
+      },
+      {
+        "id": "intel",
+        "name": "Intel",
+        "description": "To be announced"
+      },
+      {
+        "id": "joinquant",
+        "name": "JoinQuant",
+        "description": "Private fund management company founded in 2017 specializing in quantitative strategies. Nearly 80 employees and assets under management approaching CNY 10 billion; recognized for innovative investment philosophy and rigorous risk control."
+      },
+      {
+        "id": "kuaishou",
+        "name": "Kuaishou",
+        "description": "Leading content community and social platform globally. Believes every person is unique and that engagement and interactions create value; continuously improves content creation tools and services to allow users to easily record and share their lives and talents."
+      },
+      {
+        "id": "lighthouse",
+        "name": "Lighthouse",
+        "description": "Provides the fastest immigration solution for the world's brightest technologists."
+      },
+      {
+        "id": "lightly",
+        "name": "Lightly",
+        "description": "Offers a multimodal data curation and evaluation platform with ready‑to‑use environments for agent assessment and reinforcement learning, trace capture, customizable verifiers and rubrics. Also provides a vetted expert network for domain‑specific task generation, building the foundation for enterprise‑grade agents and RL systems at scale."
+      },
+      {
+        "id": "linkedin",
+        "name": "LinkedIn",
+        "description": "Building what's needed to connect the world's professionals to economic opportunity."
+      },
+      {
+        "id": "liquid-ai",
+        "name": "Liquid AI",
+        "description": "MIT spin‑off building efficient general‑purpose AI at every scale."
+      },
+      {
+        "id": "mathworks",
+        "name": "MathWorks",
+        "description": "Creator of MATLAB and Simulink, fundamental modeling and simulation tools used across research and industry for algorithm development, data analysis, visualization and numeric computation. Used at more than 6,500 colleges and universities and widely adopted in industry."
+      },
+      {
+        "id": "mila",
+        "name": "Mila – Quebec AI Institute",
+        "description": "World's largest academic research center for deep learning. Founded by Yoshua Bengio in Montreal, gathering over 1,200 researchers. Its mission is to inspire innovation and growth of AI for the benefit of all."
+      },
+      {
+        "id": "novartis",
+        "name": "Novartis",
+        "description": "Innovative medicines company reimagining medicine to improve and extend people's lives; its medicines reach more than 250 million people worldwide."
+      },
+      {
+        "id": "point72",
+        "name": "Point72 / Cubist Systematic Strategies",
+        "description": "Point72 is a leading global alternative investment firm; Cubist is its systematic investing business deploying computer‑driven trading strategies across multiple liquid asset classes."
+      },
+      {
+        "id": "pydantic",
+        "name": "Pydantic",
+        "description": "Platform giving developers visibility to stay in flow across environments (from local to production and from AI to API). Helps ship robust apps faster in languages such as Python, TypeScript and Rust."
+      },
+      {
+        "id": "qube",
+        "name": "Qube Research and Technologies",
+        "description": "Global quantitative and systematic investment manager operating across asset classes worldwide. Pushing the boundaries of innovation and delivering exceptional returns; seeks individuals who thrive in high‑performance, intellectually curious environments."
+      },
+      {
+        "id": "rbc-borealis",
+        "name": "RBC Borealis",
+        "description": "RBC's dedicated AI research center. Approximately 600 employees (including over 50 PhD‑level researchers) work to revolutionize finance through world‑class AI research, solutions and a resilient data platform."
+      },
+      {
+        "id": "runpod",
+        "name": "Runpod",
+        "description": "GPU cloud chosen by more than 500,000 developers to run all stages of AI workloads, from one‑click inference and fine‑tuning to scale‑out training clusters."
+      },
+      {
+        "id": "taobao-tmall",
+        "name": "Taobao and Tmall Group",
+        "description": "Alibaba Group's China commerce business. Offers the most diverse range of goods and services among digital commerce platforms to fulfil the needs of China's large and diverse consumer base."
+      },
+      {
+        "id": "telus-digital",
+        "name": "TELUS Digital",
+        "description": "Advances AI and ML models with high‑quality data provided by diverse AI specialists and platforms. Supports mission‑critical AI programs enabling autonomous driving, generative AI adoption, futuristic customer experiences and more."
+      },
+      {
+        "id": "together-ai",
+        "name": "Together AI",
+        "description": "AI acceleration cloud for developers and enterprises to train, fine‑tune and run inference on generative AI models with high performance, security and cost efficiency. Supports more than 200 open‑source models, enabling flexible deployment and full model ownership."
+      },
+      {
+        "id": "two-sigma",
+        "name": "Two Sigma",
+        "description": "Financial sciences company combining rigorous inquiry, data analysis and invention to solve challenges in investment management, insurance, securities, private equity and venture capital."
+      },
+      {
+        "id": "upwork",
+        "name": "Upwork",
+        "description": "World's largest work marketplace connecting businesses with top independent talent across AI, machine learning, data science and beyond. Offers flexible access to skilled professionals with enterprise‑ready solutions."
+      },
+      {
+        "id": "virtu",
+        "name": "Virtu Financial",
+        "description": "Quantitative trading firm using cutting‑edge models and infrastructure to provide liquidity to global markets."
+      },
+      {
+        "id": "voloridge",
+        "name": "Voloridge Investment Management",
+        "description": "Jupiter, Florida‑based firm that incorporates advanced data science and mathematics into systematic, market‑neutral investment strategies. Seeks intellectually curious individuals to join its team of predictive modelers and technologists."
+      },
+      {
+        "id": "voltage-park",
+        "name": "Voltage Park",
+        "description": "Neocloud provider offering flexible, cost‑effective cloud GPU solutions. Its AI Factory solution delivers complete, customized AI systems; founded in 2023 and backed by $1 billion in funding, operating six Tier 3+ U.S. data centers."
+      },
+      {
+        "id": "worldquant",
+        "name": "WorldQuant LLC",
+        "description": "Global quantitative asset management firm with over $7 billion in assets and more than 1,000 employees across 27 offices. Founded on the belief that talent is global but opportunity is not."
+      },
+      {
+        "id": "yokogawa",
+        "name": "Yokogawa Digital Corporation",
+        "description": "Consulting firm covering IT and OT areas. Advocates 'AI First Manufacturing' as a strategic concept to expand manufacturing businesses by reducing human intervention and increasing value through continuous learning and accumulation of AI."
+      }
+    ]
+  },
+  {
+    "tier": "Silver Pavilion",
+    "companies": [
+      {
+        "id": "boson-ai",
+        "name": "Boson AI",
+        "description": "Founded by experts in machine learning and AI with almost a century of combined expertise, Boson AI's vision is to make communication with machines as easy, natural and fun as talking to a human."
+      },
+      {
+        "id": "centific",
+        "name": "Centific",
+        "description": "Seattle‑based tech company pioneering the next frontier of AI. Empowers businesses with responsible, scalable AI grounded in safety, trust and data integrity, bridging cutting‑edge research with real‑world impact."
+      },
+      {
+        "id": "dandy",
+        "name": "Dandy",
+        "description": "Fast‑growing health tech startup disrupting the digital dental lab industry with machine learning, computer vision, AI‑powered CAD/CAM and robotics. Changing the healthcare industry one smile at a time."
+      },
+      {
+        "id": "dataocean",
+        "name": "DataoceanAI",
+        "description": "Empowers more than 1,000 AI enterprises and academic institutes on R&D by offering over 1,600 high‑quality off‑the‑shelf datasets and customized services (including generative AI, ethical AI and machine learning) to keep clients' models ahead of the market."
+      },
+      {
+        "id": "deccan-ai",
+        "name": "Deccan AI",
+        "description": "Helps leading AI labs, big tech and enterprises with pristine expert data for critical model training and evaluation. Pushes boundaries of advanced models in reasoning, agentic capabilities, STEM, coding and multimodality, emphasizing that models are only as good as their data and the humans behind them."
+      },
+      {
+        "id": "firstsource",
+        "name": "Firstsource",
+        "description": "Global leader providing business process solutions and services across the customer lifecycle in various industries. With a global footprint, Firstsource solves clients' biggest challenges using domain‑centered teams and cutting‑edge technology, data and analytics."
+      },
+      {
+        "id": "flow-traders",
+        "name": "Flow Traders",
+        "description": "One of the world's largest market makers operating on over 150 exchanges globally. Combines sophisticated quantitative research, cutting‑edge technology and extensive financial understanding to provide stable liquidity under all market conditions."
+      },
+      {
+        "id": "furiosa-ai",
+        "name": "FuriosaAI",
+        "description": "Builds high‑performance chips for AI inference in data centers. Aims to unlock AI at scale by creating an efficient, scalable and flexible hardware–software stack."
+      },
+      {
+        "id": "ideogram",
+        "name": "Ideogram AI",
+        "description": "Generative‑AI startup building AI‑native software for design and imagery. Equips creative professionals and teams with tools for graphic design, image generation and editing via subscriptions, enterprise APIs and custom models."
+      },
+      {
+        "id": "io-net",
+        "name": "io.net",
+        "description": "Leading cloud provider deploying and managing on‑demand GPU clusters from geographically distributed data centers. Offers thousands of GPUs for low‑latency, high‑performance use cases."
+      },
+      {
+        "id": "mats",
+        "name": "MATS Research",
+        "description": "Independent research and educational program connecting researchers with mentors in AI alignment, transparency and security. Scholars conduct research and attend talks, workshops and networking events for 12 weeks."
+      },
+      {
+        "id": "meter",
+        "name": "Meter",
+        "description": "Provides end‑to‑end enterprise networking solutions and is rebuilding the internet's infrastructure intelligently."
+      },
+      {
+        "id": "mirage",
+        "name": "Mirage",
+        "description": "AI video company building end‑to‑end foundation models and products that allow anyone to go from idea to audience in minutes."
+      },
+      {
+        "id": "modal",
+        "name": "Modal",
+        "description": "Serverless compute platform for AI inference, fine‑tuning, batch processing and sandboxed code execution. With a few lines of Python developers can run code on GPUs or CPUs and scale to thousands of containers instantly."
+      },
+      {
+        "id": "natwest",
+        "name": "NatWest Group",
+        "description": "UK‑focused banking organization serving more than 19 million customers across retail, commercial and private banking markets."
+      },
+      {
+        "id": "ntt",
+        "name": "NTT, Inc.",
+        "description": "NTT R&D spans a wide range of fields, from innovative communications services and next‑generation information network infrastructure to cutting‑edge research in areas like optical technologies."
+      },
+      {
+        "id": "pruna",
+        "name": "Pruna AI",
+        "description": "Unlocks high‑performance AI models for inference that are faster, smaller, cheaper and greener by developing state‑of‑the‑art compression methods combined with the Pruna package."
+      },
+      {
+        "id": "servicenow",
+        "name": "ServiceNow",
+        "description": "Cloud‑based platform delivering digital workflows to unlock productivity for employees and enterprises. Its AI Research Group conducts fundamental and applied research to futureproof AI‑powered experiences, making workflows smarter and AI workloads more efficient while contributing responsibly to the AI community."
+      },
+      {
+        "id": "simular",
+        "name": "Simular",
+        "description": "Autonomous computer company pioneering AI agents that can use software like humans—seeing, clicking, typing and learning across desktops, browsers and cloud environments."
+      },
+      {
+        "id": "spoc",
+        "name": "SPOC Biosciences",
+        "description": "Develops sensor‑integrated proteome‑on‑chip technology synthesizing thousands of proteins or antibody drugs directly on chips for high‑plex kinetic affinity screening. Enables AI‑enabled drug discovery, lead selection and antibody affinity maturation."
+      },
+      {
+        "id": "spotify",
+        "name": "Spotify",
+        "description": "Since 2008, Spotify has redefined how the world listens by connecting creators with audiences. With over 696 million listeners (including 276 million subscribers) in more than 180 markets, Spotify offers brands an unmatched opportunity to engage with the world's largest active audio community."
+      },
+      {
+        "id": "thomson-reuters",
+        "name": "Thomson Reuters",
+        "description": "Content‑driven technology company building AI infrastructure for professionals in law, tax, risk and journalism. Combines trusted content, editorial depth and domain expertise with TR Labs to turn frontier advances into responsible, production‑grade systems and is backed by more than $10 billion and top model/cloud partnerships."
+      },
+      {
+        "id": "toloka",
+        "name": "Toloka AI Inc.",
+        "description": "Mission is to empower businesses with high‑quality data to develop safe, responsible and trustworthy AI products."
+      },
+      {
+        "id": "wayve",
+        "name": "Wayve",
+        "description": "Pioneering embodied AI for autonomous mobility. Develops foundation models enabling vehicles to understand, adapt and drive safely in complex environments; uses an end‑to‑end deep learning approach for scalable general‑purpose driving intelligence across vehicles and geographies."
+      }
+    ]
+  },
+  {
+    "tier": "Bronze",
+    "companies": [
+      {
+        "id": "abaka",
+        "name": "Abaka AI",
+        "description": "Leading provider of high‑quality data solutions for the AI industry. Empowers tech companies and research institutions to build reliable, mission‑critical AI systems by providing expertly curated datasets and advanced data services."
+      },
+      {
+        "id": "astrus",
+        "name": "Astrus",
+        "description": "AI company transforming microchip design by automating analog layout, the biggest bottleneck in chip development, to accelerate global computation and empower designers to build the most advanced semiconductors."
+      },
+      {
+        "id": "bagel-labs",
+        "name": "Bagel Labs",
+        "description": "Distributed machine‑learning research lab."
+      },
+      {
+        "id": "basis",
+        "name": "Basis Research Institute",
+        "description": "Non‑profit AI research institute aiming to build a universal reasoning engine to advance science and solve societal problems."
+      },
+      {
+        "id": "clarifai",
+        "name": "Clarifai",
+        "description": "Global leader in AI and pioneer of a full‑stack AI lifecycle and orchestration platform that helps organizations create and control AI workloads in any environment with a unified platform. With over a decade of experience supporting millions of custom models and billions of operations, Clarifai pioneered compute innovations."
+      },
+      {
+        "id": "conway",
+        "name": "Conway",
+        "description": "Automates pattern discovery to replace operations teams in areas like fraud, customer service and security operations. Based in San Francisco and backed by Kleiner Perkins."
+      },
+      {
+        "id": "deep-genomics",
+        "name": "Deep Genomics Inc.",
+        "description": "Multidisciplinary team of ML scientists, biologists and engineers building AI models of biology and using them to develop RNA‑targeted therapies for complex diseases. Actively recruiting exceptional talent and has offices in Toronto and Cambridge, Massachusetts."
+      },
+      {
+        "id": "lenovo",
+        "name": "Lenovo",
+        "description": "Global technology powerhouse with US$69 billion in revenue, serving millions of customers in 180 markets. Focused on delivering 'Smarter Technology for All,' Lenovo offers a full stack of AI‑enabled, AI‑ready and AI‑optimized technology."
+      },
+      {
+        "id": "lightning-ai",
+        "name": "Lightning AI",
+        "description": "Platform that lets developers deploy models or containers as autoscaling APIs with zero code. Enables building and sharing APIs for data preparation, training, pipelines, retrieval‑augmented generation (RAG), agents and more."
+      },
+      {
+        "id": "nec",
+        "name": "NEC",
+        "description": "Japanese company founded in 1899 with a distinguished history of innovation. It pioneered computing by developing its first computer in 1958 and continues to expand its technological footprint through significant investments."
+      },
+      {
+        "id": "openai",
+        "name": "OpenAI",
+        "description": "AI research and deployment company whose mission is to ensure that artificial general intelligence benefits all of humanity."
+      },
+      {
+        "id": "pdt",
+        "name": "PDT Partners",
+        "description": "Develops quantitative models to identify market inefficiencies and predict movements. Once rigorously tested, models run live on automated trading systems across global electronic markets. Driven by scientific principles and a compassionate culture."
+      },
+      {
+        "id": "sanctuary",
+        "name": "Sanctuary AI",
+        "description": "General‑purpose robotics and physical AI company known for the Phoenix robot. Focused on creating dexterous intelligence to address labor challenges facing many organizations."
+      },
+      {
+        "id": "scaled-cognition",
+        "name": "Scaled Cognition, Inc.",
+        "description": "Model lab for customer experience. Builds specialized conversational AI models that are reliable, deterministic and policy‑compliant with secure VPC deployment; designed to enable agents with higher automation rates and eliminate hallucinations."
+      },
+      {
+        "id": "sonicjobs",
+        "name": "SonicJobs",
+        "description": "Developed a browser agent that allows candidates to seamlessly apply across any job board and create a system of record. Works to push technology boundaries and make the impossible possible."
+      },
+      {
+        "id": "uber-ai",
+        "name": "Uber AI Solutions",
+        "description": "One‑stop partner for enterprises aiming to innovate and scale. Combines AI and human intelligence to build AI efficiently at scale across data labeling, collection, product testing, localization and other tasks."
+      },
+      {
+        "id": "virtue-ai",
+        "name": "Virtue AI",
+        "description": "Provides advanced AI security platforms, safeguarding applications and agents with automated red teaming, real‑time guardrails and systematic governance."
+      }
+    ]
+  },
+  {
+    "tier": "Book Publishers",
+    "companies": [
+      {
+        "id": "acm",
+        "name": "Association for Computing Machinery (ACM)",
+        "description": "World's largest computing society that brings together educators, researchers and professionals to inspire dialogue, share resources and address challenges. Promotes computer research through journals, magazines and proceedings of more than 170 conferences."
+      },
+      {
+        "id": "cambridge-press",
+        "name": "Cambridge University Press",
+        "description": "Not‑for‑profit publisher dating from 1534 and part of the University of Cambridge. Its mission is to unlock people's potential with learning and research solutions by combining state‑of‑the‑art content with high standards of scholarship, writing and production."
+      },
+      {
+        "id": "intelligent-computing",
+        "name": "Intelligent Computing",
+        "description": "Open‑access journal published by the American Association for the Advancement of Science (AAAS) aimed at building an open communication and cooperation platform for global science and technology professionals in intelligent computing."
+      },
+      {
+        "id": "iop",
+        "name": "IOP Publishing",
+        "description": "Leading learned‑society physics publisher. Its Machine Learning series is the first open access journal series dedicated to the application and development of machine learning and AI for the sciences."
+      },
+      {
+        "id": "springer",
+        "name": "Springer",
+        "description": "Leading global scientific and technical publisher of journals and books. Publishes conference proceedings, book series, textbooks and major reference works from distinguished authors."
+      },
+      {
+        "id": "mit-press",
+        "name": "The MIT Press",
+        "description": "Major university press and leading publisher of books and journals at the intersection of science, technology, art, social science and design."
+      },
+      {
+        "id": "translated",
+        "name": "Translated",
+        "description": "Leading language services provider and pioneer in using AI to assist professional translators. Founded in 1999, it aims to enable everyone to understand and be understood in their own language."
+      }
+    ]
+  },
+  {
+    "tier": "Mexico Sponsor",
+    "companies": [
+      {
+        "id": "gbm",
+        "name": "GBM",
+        "description": "Since 1985 GBM has promoted purposeful investing and created an integral ecosystem of financial services and products in Mexico. It provides clients with the possibility to dream and the instruments to realize those dreams, the security of having their assets managed by experts and the advantage of working with a top team."
+      }
+    ]
+  }
+]
+
