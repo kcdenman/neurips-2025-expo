@@ -25,6 +25,7 @@ export default function Home() {
   const [notes, setNotes] = useState<Note>({});
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedTiers, setSelectedTiers] = useState<string[]>([]);
+  const [showOnlyWithNotes, setShowOnlyWithNotes] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);
 
   // Load notes from localStorage on mount
@@ -52,15 +53,19 @@ export default function Home() {
 
   const tiers = exhibitorsData.map((tier: Tier) => tier.tier);
 
-  // Filter exhibitors based on search and tier selection
+  // Filter exhibitors based on search, tier selection, and notes
   const filteredExhibitors = exhibitorsData
     .filter((tier: Tier) => selectedTiers.length === 0 || selectedTiers.includes(tier.tier))
     .map((tier: Tier) => ({
       ...tier,
-      companies: tier.companies.filter((company: Company) =>
-        company.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        company.description.toLowerCase().includes(searchTerm.toLowerCase())
-      )
+      companies: tier.companies.filter((company: Company) => {
+        const matchesSearch = company.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+          company.description.toLowerCase().includes(searchTerm.toLowerCase());
+        const hasNote = notes[company.id] && notes[company.id].trim().length > 0;
+        const matchesNoteFilter = !showOnlyWithNotes || hasNote;
+        
+        return matchesSearch && matchesNoteFilter;
+      })
     }))
     .filter((tier: Tier) => tier.companies.length > 0);
 
@@ -102,7 +107,10 @@ export default function Home() {
           <TierFilter 
             tiers={tiers} 
             selectedTiers={selectedTiers} 
-            setSelectedTiers={setSelectedTiers} 
+            setSelectedTiers={setSelectedTiers}
+            showOnlyWithNotes={showOnlyWithNotes}
+            setShowOnlyWithNotes={setShowOnlyWithNotes}
+            notesCount={notesCount}
           />
         </div>
 
